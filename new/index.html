@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculadora TOP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>CALCULADORA TOP</h1>
+
+<h3>Numero 1</h3>
+<input type="number" id="n1" placeholder="numero 1">
+
+<h3>Numero 2</h3>
+<input type="number" id="n2" placeholder="numero 2">
+
+<br><br>
+
+<h3>Operacoes</h3>
+
+<button onclick="soma()">Somar</button>
+<button onclick="sub()">Subtrair</button>
+<button onclick="multi()">Multiplicar</button>
+<button onclick="div()">Dividir</button>
+<button onclick="pot()">Potencia</button>
+<button onclick="raiz()">Raiz</button>
+<button onclick="fato()">Fatorial</button>
+<button onclick="porc()">Porcentagem</button>
+
+<!-- NEW: Clear button -->
+<button onclick="limpar()" id="btn-limpar">Limpar</button>
+
+<h3>Resultado</h3>
+<p>Final: <span id="resultado">_</span></p>
+
+<!-- NEW: History section -->
+<h3>Historico</h3>
+<ul id="historico"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
